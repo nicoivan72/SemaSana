@@ -1,0 +1,16 @@
+{
+  "name": "SemaSana · Menús saludables",
+  "short_name": "SemaSana",
+  "description": "Menús saludables semanales, recetas fáciles y la lista de la compra hecha.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFF8EC",
+  "theme_color": "#2E7D32",
+  "icons": [
+    { "src": "img/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
